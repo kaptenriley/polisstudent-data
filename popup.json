@@ -21,7 +21,7 @@
   ],
   "meddelanden" : [
     {
-      "aktiv" : true,
+      "aktiv" : false,
       "bakgrund" : "#0D1E3C",
       "farg" : "#F7CF5F",
       "id" : "ruta-20261106-235550",
