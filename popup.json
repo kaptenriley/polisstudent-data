@@ -23,17 +23,77 @@
     {
       "aktiv": true,
       "fran": "2026-12-02",
-      "id": "krispsykologi-seminarium",
+      "id": "krispsykologi-seminarium-p3a",
       "ikon": "person.3.fill",
       "klasser": [
-        "P3A",
-        "P3B",
-        "P3C",
-        "P3D",
-        "P3E",
+        "P3A"
+      ],
+      "text": "Ditt seminarium om krisreaktioner är torsdag 10 december kl. 08.15 i M1050. Förbered med din basgrupp – allt finns under På gång.",
+      "till": "2026-12-10",
+      "titel": "Missa inte seminariet i krispsykologi",
+      "visa": "en gång"
+    },
+    {
+      "aktiv": true,
+      "fran": "2026-12-02",
+      "id": "krispsykologi-seminarium-p3b",
+      "ikon": "person.3.fill",
+      "klasser": [
+        "P3B"
+      ],
+      "text": "Ditt seminarium om krisreaktioner är torsdag 10 december kl. 13.15 i K1040. Förbered med din basgrupp – allt finns under På gång.",
+      "till": "2026-12-10",
+      "titel": "Missa inte seminariet i krispsykologi",
+      "visa": "en gång"
+    },
+    {
+      "aktiv": true,
+      "fran": "2026-12-02",
+      "id": "krispsykologi-seminarium-p3c",
+      "ikon": "person.3.fill",
+      "klasser": [
+        "P3C"
+      ],
+      "text": "Ditt seminarium om krisreaktioner är onsdag 9 december kl. 10.15 i Po112b. Förbered med din basgrupp – allt finns under På gång.",
+      "till": "2026-12-09",
+      "titel": "Missa inte seminariet i krispsykologi",
+      "visa": "en gång"
+    },
+    {
+      "aktiv": true,
+      "fran": "2026-12-02",
+      "id": "krispsykologi-seminarium-p3d",
+      "ikon": "person.3.fill",
+      "klasser": [
+        "P3D"
+      ],
+      "text": "Ditt seminarium om krisreaktioner är onsdag 9 december kl. 08.15 i O2019. Förbered med din basgrupp – allt finns under På gång.",
+      "till": "2026-12-09",
+      "titel": "Missa inte seminariet i krispsykologi",
+      "visa": "en gång"
+    },
+    {
+      "aktiv": true,
+      "fran": "2026-12-02",
+      "id": "krispsykologi-seminarium-p3e",
+      "ikon": "person.3.fill",
+      "klasser": [
+        "P3E"
+      ],
+      "text": "Ditt seminarium om krisreaktioner är onsdag 9 december kl. 13.15 i O2019. Förbered med din basgrupp – allt finns under På gång.",
+      "till": "2026-12-09",
+      "titel": "Missa inte seminariet i krispsykologi",
+      "visa": "en gång"
+    },
+    {
+      "aktiv": true,
+      "fran": "2026-12-02",
+      "id": "krispsykologi-seminarium-p3f",
+      "ikon": "person.3.fill",
+      "klasser": [
         "P3F"
       ],
-      "text": "Informationen kom sent: varje basgrupp läser sina texter, kopplar dem till frågeställningarna och presenterar för klassen med PowerPoint – ca 17–20 minuter per grupp. Seminariet är 9–10 december beroende på klass. Allt står under På gång.",
+      "text": "Ditt seminarium om krisreaktioner är torsdag 10 december kl. 10.15 i K1254. Förbered med din basgrupp – allt finns under På gång.",
       "till": "2026-12-10",
       "titel": "Missa inte seminariet i krispsykologi",
       "visa": "en gång"
