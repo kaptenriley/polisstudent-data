@@ -1,52 +1,70 @@
 {
-  "mallar" : [
+  "mallar": [
     {
-      "bakgrund" : "#0D1E3C",
-      "farg" : "#F7CF5F",
-      "logo" : "https://kaptenriley.github.io/polisstudent-data/logos/polisplugg.png",
-      "namn" : "Polisplugg"
+      "bakgrund": "#0D1E3C",
+      "farg": "#F7CF5F",
+      "logo": "https://kaptenriley.github.io/polisstudent-data/logos/polisplugg.png",
+      "namn": "Polisplugg"
     },
     {
-      "bakgrund" : "#0D1E3C",
-      "farg" : "#FFD65C",
-      "logo" : "https://kaptenriley.github.io/polisstudent-data/logos/polisbanken.png",
-      "namn" : "Polisbanken"
+      "bakgrund": "#0D1E3C",
+      "farg": "#FFD65C",
+      "logo": "https://kaptenriley.github.io/polisstudent-data/logos/polisbanken.png",
+      "namn": "Polisbanken"
     },
     {
-      "bakgrund" : "#0D1E3C",
-      "farg" : "#FFD65C",
-      "logo" : "https://kaptenriley.github.io/polisstudent-data/logos/poliscase.png",
-      "namn" : "Poliscase"
+      "bakgrund": "#0D1E3C",
+      "farg": "#FFD65C",
+      "logo": "https://kaptenriley.github.io/polisstudent-data/logos/poliscase.png",
+      "namn": "Poliscase"
     }
   ],
-  "meddelanden" : [
+  "meddelanden": [
     {
-      "aktiv" : false,
-      "bakgrund" : "#0D1E3C",
-      "farg" : "#F7CF5F",
-      "id" : "ruta-20261106-235550",
-      "ikon" : "book.fill",
-      "knapp" : "Till Polisplugg",
-      "lank" : "https://apps.apple.com/se/app/polis-detektor-kamera-radar/id1643416096",
-      "logo" : "https://kaptenriley.github.io/polisstudent-data/logos/polisplugg.png",
-      "text" : "Förhör dig själv inför tentorna med frågor som följer kurserna på polisprogrammet.",
-      "titel" : "Plugga smartare med Polisplugg",
-      "visa" : "en gång"
+      "aktiv": true,
+      "fran": "2026-12-02",
+      "id": "krispsykologi-seminarium",
+      "ikon": "person.3.fill",
+      "klasser": [
+        "P3A",
+        "P3B",
+        "P3C",
+        "P3D",
+        "P3E",
+        "P3F"
+      ],
+      "text": "Informationen kom sent: varje basgrupp läser sina texter, kopplar dem till frågeställningarna och presenterar för klassen med PowerPoint – ca 17–20 minuter per grupp. Seminariet är 9–10 december beroende på klass. Allt står under På gång.",
+      "till": "2026-12-10",
+      "titel": "Missa inte seminariet i krispsykologi",
+      "visa": "en gång"
     },
     {
-      "aktiv" : false,
-      "bakgrund" : "#0D1E3C",
-      "farg" : "#FFD65C",
-      "fran" : "2026-11-17",
-      "id" : "poliscase-1",
-      "ikon" : "shield.lefthalf.filled",
-      "knapp" : "Ladda ner Poliscase",
-      "lank" : "https://apps.apple.com/LÄGG-IN-LÄNKEN-HÄR",
-      "logo" : "https://kaptenriley.github.io/polisstudent-data/logos/poliscase.png",
-      "text" : "Poliscase-appen låter dig öva på situationer från polisarbetet – på bussen, i soffan eller inför praktiken.",
-      "till" : "2026-12-31",
-      "titel" : "Träna på riktiga case",
-      "visa" : "en gång"
+      "aktiv": false,
+      "bakgrund": "#0D1E3C",
+      "farg": "#F7CF5F",
+      "id": "ruta-20261106-235550",
+      "ikon": "book.fill",
+      "knapp": "Till Polisplugg",
+      "lank": "https://apps.apple.com/se/app/polis-detektor-kamera-radar/id1643416096",
+      "logo": "https://kaptenriley.github.io/polisstudent-data/logos/polisplugg.png",
+      "text": "Förhör dig själv inför tentorna med frågor som följer kurserna på polisprogrammet.",
+      "titel": "Plugga smartare med Polisplugg",
+      "visa": "en gång"
+    },
+    {
+      "aktiv": false,
+      "bakgrund": "#0D1E3C",
+      "farg": "#FFD65C",
+      "fran": "2026-11-17",
+      "id": "poliscase-1",
+      "ikon": "shield.lefthalf.filled",
+      "knapp": "Ladda ner Poliscase",
+      "lank": "https://apps.apple.com/LÄGG-IN-LÄNKEN-HÄR",
+      "logo": "https://kaptenriley.github.io/polisstudent-data/logos/poliscase.png",
+      "text": "Poliscase-appen låter dig öva på situationer från polisarbetet – på bussen, i soffan eller inför praktiken.",
+      "till": "2026-12-31",
+      "titel": "Träna på riktiga case",
+      "visa": "en gång"
     }
   ]
 }
