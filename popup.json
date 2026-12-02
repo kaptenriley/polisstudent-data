@@ -21,6 +21,17 @@
   ],
   "meddelanden": [
     {
+      "id": "uppdatera-till-1-1",
+      "aktiv": false,
+      "titel": "Ny version av Inte Moodle",
+      "text": "Uppdatera appen så att schemat blir rätt. Den 18 januari byter alla klasser grupp inför termin 4, och den här versionen hänger inte med i bytet.",
+      "knapp": "Uppdatera i App Store",
+      "lank": "https://apps.apple.com/se/search?term=Inte%20Moodle",
+      "ikon": "arrow.down.app.fill",
+      "visa": "varje dag",
+      "visaTillVersion": "1.1"
+    },
+    {
       "aktiv": true,
       "fran": "2026-12-02",
       "id": "krispsykologi-seminarium-p3a",

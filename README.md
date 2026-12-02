@@ -4,7 +4,9 @@ Filer som appen **Inte Moodle** hämtar från GitHub Pages (`https://kaptenriley
 
 | Fil | Vad |
 |---|---|
-| `data.json` | Krypterad studentdata (klasslista, handledningar, förberedelser). Skapas med `tools/kryptera.py` i repot inte-moodle. Redigera inte för hand. |
+| `data-v2.json` | Krypterad studentdata för version 1.1 och senare (klasslista, handledningar, förberedelser, terminsbyte). Skapas med `tools/kryptera.py` i repot inte-moodle. Redigera inte för hand. |
+| `data.json` | Samma data, läses bara av version 1.0. Byts mot `data-1.0-tom.json` när 1.0 ska tömmas (se nedan). |
+| `data-1.0-tom.json`, `tom.json` | Färdig "tom" version för 1.0: inget schema, inga förberedelser, bara posten "Uppdatera Inte Moodle". |
 | `popup.json` | Pop-up-rutor som visas i appen (t.ex. Polisplugg och Poliscase). Får redigeras direkt här. |
 
 ## Skicka ut en pop-up
@@ -36,3 +38,9 @@ Visas flera aktiva meddelanden samtidigt kommer de ett i taget, i den ordning de
 
 Kommatecken mellan meddelanden och citattecken runt text är viktiga – en felaktig fil gör att inga rutor visas
 (appen fungerar annars som vanligt). Kontrollera gärna filen på jsonlint.com innan du sparar.
+
+## Tömma version 1.0 (tvinga uppdatering)
+
+Version 1.0 kan inte låsas, men den kan tömmas: kopiera `data-1.0-tom.json` över `data.json`.
+1.0 hämtar då schemat från `tom.json` (tomt) och visar bara posten "Uppdatera Inte Moodle".
+Version 1.1 och senare påverkas inte (de läser `data-v2.json`). Ångra genom att kopiera `data-v2.json` till `data.json`.
